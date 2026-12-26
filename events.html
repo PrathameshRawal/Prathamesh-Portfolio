@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Attended Events | Prathamesh Rawal</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f4f8ff;
+            color: #172b4d;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            color: #1769aa;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #1769aa;
+            font-weight: 600;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px 45px;
+        }
+
+        .hero span {
+            color: #2586d6;
+            font-weight: 700;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            color: #64748b;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        .events-container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 25px 25px 80px;
+        }
+
+        .section-heading {
+            margin-bottom: 30px;
+        }
+
+        .section-heading h2 {
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        .section-heading p {
+            color: #718096;
+        }
+
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .event-card {
+            background: #ffffff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(30,80,130,0.08);
+            transition: 0.3s ease;
+            border: 1px solid #e5eef8;
+        }
+
+        .event-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 30px rgba(30,80,130,0.13);
+        }
+
+        .event-image {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            background: #e5eef8;
+        }
+
+        .event-content {
+            padding: 25px;
+        }
+
+        .event-tag {
+            display: inline-block;
+            background: #e6f3ff;
+            color: #1769aa;
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .event-content h3 {
+            font-size: 21px;
+            margin-bottom: 12px;
+            color: #17365d;
+        }
+
+        .event-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            color: #718096;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .event-info i {
+            color: #2586d6;
+            margin-right: 5px;
+        }
+
+        .event-content p {
+            color: #64748b;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 11px 20px;
+            background: #1769aa;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #104c80;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #718096;
+            background: #ffffff;
+            border-top: 1px solid #e5eef8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                padding: 18px 5%;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .events-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .event-image {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Prathamesh Rawal</div>
+        <a href="index.html">
+            <i class="fas fa-arrow-left"></i> Back to Portfolio
+        </a>
+    </header>
+
+    <section class="hero">
+        <span>MY PARTICIPATION</span>
+        <h1>Attended Events</h1>
+        <p>
+            Exploring technology, learning from industry experts,
+            connecting with communities, and gaining practical exposure
+            through events, workshops, and hackathons.
+        </p>
+
+        <a href="index.html" class="back-btn">
+            <i class="fas fa-house"></i> Home
+        </a>
+    </section>
+
+    <main class="events-container">
+
+        <div class="section-heading">
+            <h2>Events & Participation</h2>
+            <p>Some of the events and technology experiences I've participated in.</p>
+        </div>
+
+        <div class="events-grid">
+
+        <!-- EVENT 1: WORDCAMP KOLHAPUR -->
+<div class="event-card">
+    <img
+        src="./Event-Photos/wordcamp-kolhapur.jpg"
+        alt="WordCamp Kolhapur"
+        class="event-image"
+    >
+
+    <div class="event-content">
+        <span class="event-tag">Community Event</span>
+
+        <h3>WordCamp Kolhapur</h3>
+
+        <div class="event-info">
+            <span><i class="fas fa-map-marker-alt"></i> Kolhapur</span>
+            <span><i class="fas fa-users"></i> WordPress Community</span>
+        </div>
+
+        <p>
+            Participated in WordCamp Kolhapur, connecting with
+            the local WordPress community and learning about
+            website development and digital technologies.
+        </p>
+    </div>
+</div>    
+
+<!-- EVENT 2: AWS STUDENT BUILDER GROUP - PUNE -->
+<div class="event-card">
+    <img
+        src="./Event-Photos/aws-student-builder-pune.jpg"
+        alt="AWS Student Builder Group Pune"
+        class="event-image"
+    >
+
+    <div class="event-content">
+        <span class="event-tag">AWS Community Event</span>
+
+        <h3>AWS Student Community Day – Pune</h3>
+
+        <div class="event-info">
+            <span><i class="fas fa-map-marker-alt"></i> Pune</span>
+            <span><i class="fas fa-cloud"></i> AWS Community</span>
+        </div>
+
+        <p>
+            Participated in an AWS student community event,
+            exploring cloud technology, learning opportunities,
+            and networking with fellow student builders.
+        </p>
+    </div>
+</div>
+
+<!-- EVENT 3: WORDCAMP ASIA -->
+<div class="event-card">
+    <img
+        src="./Event-Photos/wordcamp-asia.jpg"
+        alt="WordCamp Asia"
+        class="event-image"
+    >
+
+    <div class="event-content">
+        <span class="event-tag">WordPress Community Event</span>
+
+        <h3>WordCamp Asia - Mumbai</h3>
+
+        <div class="event-info">
+            <span><i class="fas fa-globe"></i> Asia</span>
+            <span><i class="fas fa-users"></i> WordPress Community</span>
+        </div>
+
+        <p>
+            Attended WordCamp Asia, engaging with the WordPress
+            community and exploring web development, technology,
+            and digital innovation.
+        </p>
+    </div>
+</div>
+
+<!-- EVENT 4: AWS STUDENT BUILDER GROUP - KOLHAPUR -->
+            <div class="event-card">
+                <img
+                    src="./Event-Photos/aws-student-community-kolhapur.jpg"
+                    alt="AWS Student Community Day Kolhapur"
+                    class="event-image"
+                >
+
+                <div class="event-content">
+                    <span class="event-tag">Technology Event</span>
+
+                    <h3>AWS Student Community Day – Kolhapur</h3>
+
+                    <div class="event-info">
+                        <span><i class="fas fa-map-marker-alt"></i> Kolhapur</span>
+                        <span><i class="fas fa-users"></i> Student Community</span>
+                    </div>
+
+                    <p>
+                        Participated in AWS Student Community Day,
+                        gaining exposure to the cloud computing ecosystem
+                        and the student technology community.
+                    </p>
+                </div>
+            </div>
+
+    </main>
+
+    <footer>
+        © 2026 Prathamesh Rawal. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
